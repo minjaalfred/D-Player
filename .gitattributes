@@ -1,0 +1,24 @@
+# --- Language ---
+# The stitch_compose_music_player/ folder holds Stitch design-export mockups
+# (HTML prototypes + their screen.png). Without this override linguist counts
+# those ~12 MB of HTML as 100% of the repo and hides Kotlin. Classify every
+# design file as HTML explicitly, and mark Android XML as Kotlin-friendly so the
+# language bar reads Kotlin / XML / ... instead of "HTML 100%".
+*.kt    linguist-language=Kotlin
+*.kts   linguist-language=Kotlin
+*.xml   linguist-language=XML
+*.html  linguist-language=HTML
+*.json  linguist-language=JSON
+*.gradle   linguist-language=Gradle
+*.properties linguist-language=Properties
+*.bat   linguist-language=Windows
+*.ps1   linguist-language=PowerShell
+*.png   linguist-language=PNG
+*.ttf   linguist-language=TTF
+*.jar   linguist-language=Java
+
+# Android's own XML layouts/styles shouldn't dominate the language bar either.
+res/**/*  linguist-language=XML linguist-vendored
+
+# Design exports aren't the product source — keep them out of language stats.
+stitch_compose_music_player/**  linguist-vendored

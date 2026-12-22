@@ -14,6 +14,25 @@ D-Player is a full-featured local music player for Android. It scans your device
 
 ---
 
+## Screens
+
+<table>
+<tr>
+<td width="25%" align="center"><img src="screenshots/library.png" width="100%"></td>
+<td width="25%" align="center"><img src="screenshots/now_playing.png" width="100%"></td>
+<td width="25%" align="center"><img src="screenshots/playlists.png" width="100%"></td>
+<td width="25%" align="center"><img src="screenshots/equalizer.png" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>Library</b></sub></td>
+<td align="center"><sub><b>Now Playing</b></sub></td>
+<td align="center"><sub><b>Playlists</b></sub></td>
+<td align="center"><sub><b>Equalizer</b></sub></td>
+</tr>
+</table>
+
+---
+
 ## Key Features
 
 ### Playback Engine
