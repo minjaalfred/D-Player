@@ -1,0 +1,21 @@
+# Built artifacts
+build/
+/*/build/
+*.apk
+*.aab
+
+# Gradle
+.gradle/
+.kotlin/
+.kotlin.7z
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Local config (SDK path etc.)
+local.properties
+
+# Working docs / design exports
+*.docx

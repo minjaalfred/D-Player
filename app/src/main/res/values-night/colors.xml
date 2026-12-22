@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dplayer_primary">#FF6200EE</color>
+    <color name="dplayer_primary_variant">#FF3700B3</color>
+    <color name="dplayer_secondary">#FF03DAC5</color>
+    <color name="dplayer_secondary_variant">#FF018786</color>
+    <color name="dplayer_background">#FF0A0A0A</color>
+    <color name="dplayer_surface">#FF121212</color>
+    <color name="dplayer_on_background">#FFFFFFFF</color>
+    <color name="dplayer_on_surface">#FFFFFFFF</color>
+    <color name="dplayer_accent">#FFBB86FC</color>
+    <color name="dplayer_error">#FFCF6679</color>
+</resources>

@@ -1,0 +1,294 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400..700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode: "class", theme: {extend: {colors: {"surface-variant": "#363435", "on-background": "#e6e1e2", "surface-bright": "#3a393a", "error-container": "#93000a", "outline-variant": "#48464b", secondary: "#cac5cb", "on-error": "#690005", "surface-tint": "#cac4d3", outline: "#938f96", tertiary: "#cdc6af", surface: "#141314", "on-tertiary-fixed": "#1e1c0d", "tertiary-fixed-dim": "#cdc6af", "on-primary": "#322f3a", "secondary-container": "#4a484d", "inverse-primary": "#605c69", "surface-container-high": "#2b2a2a", "on-secondary-container": "#bbb7bd", "secondary-fixed": "#e6e1e7", "surface-dim": "#141314", "primary-fixed": "#e7e0ef", "on-primary-fixed": "#1d1a24", "tertiary-container": "#2d2a1a", "on-error-container": "#ffdad6", "secondary-fixed-dim": "#cac5cb", background: "#141314", "inverse-on-surface": "#313031", "surface-container-lowest": "#0f0e0f", error: "#ffb4ab", "tertiary-fixed": "#e9e2ca", "on-secondary-fixed": "#1c1b1f", "on-surface-variant": "#cac5cc", "on-primary-container": "#948e9c", "on-tertiary": "#343120", "on-tertiary-container": "#96917c", "surface-container": "#201f20", "on-surface": "#e6e1e2", "on-secondary-fixed-variant": "#48464b", "primary-fixed-dim": "#cac4d3", primary: "#cac4d3", "on-secondary": "#312f34", "on-primary-fixed-variant": "#494551", "on-tertiary-fixed-variant": "#4b4735", "inverse-surface": "#e6e1e2", "primary-container": "#2b2833", "surface-container-highest": "#363435", "surface-container-low": "#1c1b1c"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {margin: "1.25rem", gutter: "1rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-xl": "2rem", "space-sm": "0.5rem", "space-md": "1rem"}, fontFamily: {"label-sm": ["Roboto Flex"], "headline-lg": ["Roboto Flex"], "body-md": ["Roboto Flex"], "label-md": ["Roboto Flex"], "label-lg": ["Roboto Flex"], "headline-sm": ["Roboto Flex"], "display-lg-mobile": ["Roboto Flex"], "display-lg": ["Roboto Flex"], "title-md": ["Roboto Flex"], "headline-md": ["Roboto Flex"], "body-lg": ["Roboto Flex"], "title-lg": ["Roboto Flex"], headline: ["Roboto Flex"], display: ["Roboto Flex"], body: ["Roboto Flex"], label: ["Roboto Flex"]}, fontSize: {"label-sm": ["11px", {lineHeight: "14px", letterSpacing: "0.03em", fontWeight: "500"}], "headline-lg": ["28px", {lineHeight: "36px", letterSpacing: "-0.015em", fontWeight: "600"}], "body-md": ["14px", {lineHeight: "20px", fontWeight: "400"}], "label-md": ["12px", {lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500"}], "label-lg": ["14px", {lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "500"}], "headline-sm": ["20px", {lineHeight: "28px", fontWeight: "600"}], "display-lg-mobile": ["28px", {lineHeight: "34px", letterSpacing: "-0.02em", fontWeight: "700"}], "display-lg": ["36px", {lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "700"}], "title-md": ["16px", {lineHeight: "22px", letterSpacing: "0.005em", fontWeight: "500"}], "headline-md": ["24px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}], "body-lg": ["16px", {lineHeight: "24px", fontWeight: "400"}], "title-lg": ["18px", {lineHeight: "24px", fontWeight: "500"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="D-Player Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDoVWmyI5zdrY1mcIX_usCIAknBCGZLP9VH1IWij4GzdpA6wfl1sC8iQagXdLSCHSC2kAvTdEuKGBcN1ns7gSLEgVSi_MZrcsMrDCHoJ7sRMKcZHxNsg6G8mc9QSAW2s4auxeihVbbDx2q_8xSsajOSOgB-FGi4tv4QWURvXcfuEnNIDPRrhHT2Lv5zcqHJYi57Qdl0P6pNr8xBeMTl39Mc6LuHJovHJOcj2F_NnI4"><div class="flex flex-col min-w-0"><span class="font-title-md text-title-md text-on-surface truncate">D-Player</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Playlists</span></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Search" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined">search</span></button><button aria-label="DLNA Cast" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-secondary hover:bg-surface-container-high transition-colors" type="button"></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full gap-space-lg pb-space-xl">
+<!-- Segmented Material 3 Tab Switcher -->
+<div aria-label="Library View" class="w-full bg-surface-container-low p-space-xs rounded-full flex items-center gap-space-xs shadow-sm" role="tablist">
+<button aria-selected="true" class="flex-1 py-space-sm px-space-md rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-all shadow-md" id="tab-playlists" role="tab" type="button">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &quot;FILL&quot; 1;">queue_music</span>
+<span>Playlists</span>
+</button>
+<button aria-selected="false" class="flex-1 py-space-sm px-space-md rounded-full text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-all" id="tab-folders" role="tab" type="button">
+<span class="material-symbols-outlined text-[18px]">folder_open</span>
+<span>Local Folders</span>
+</button>
+</div>
+<!-- Playlists View -->
+<div class="flex flex-col gap-space-lg" id="view-playlists">
+<!-- Smart Mixes Section -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &quot;FILL&quot; 1;">auto_awesome</span>
+<h2 class="font-title-lg text-title-lg text-on-surface">Smart Mixes</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary/15 px-space-sm py-space-xs rounded-full">Auto-updated</span>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<!-- Most Played -->
+<button class="group relative overflow-hidden rounded-xl bg-surface-container-low p-space-md text-left flex flex-col justify-between min-h-[116px] shadow-sm hover:bg-surface-container transition-all active:scale-[0.98]" type="button">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-transparent opacity-80 pointer-events-none"></div>
+<div class="relative flex items-start justify-between w-full">
+<div class="w-10 h-10 rounded-xl bg-primary/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">trending_up</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors text-[20px]">play_circle</span>
+</div>
+<div class="relative flex flex-col mt-space-md">
+<span class="font-title-md text-title-md text-on-surface truncate">Most Played</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">142 tracks • 9h 18m</span>
+</div>
+</button>
+<!-- Recently Added -->
+<button class="group relative overflow-hidden rounded-xl bg-surface-container-low p-space-md text-left flex flex-col justify-between min-h-[116px] shadow-sm hover:bg-surface-container transition-all active:scale-[0.98]" type="button">
+<div class="absolute inset-0 bg-gradient-to-br from-secondary/20 via-transparent to-transparent opacity-80 pointer-events-none"></div>
+<div class="relative flex items-start justify-between w-full">
+<div class="w-10 h-10 rounded-xl bg-secondary/20 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">new_releases</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary transition-colors text-[20px]">play_circle</span>
+</div>
+<div class="relative flex flex-col mt-space-md">
+<span class="font-title-md text-title-md text-on-surface truncate">Recently Added</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">38 tracks • 2h 44m</span>
+</div>
+</button>
+<!-- Hi-Res Only (24-bit) -->
+<button class="group relative overflow-hidden rounded-xl bg-surface-container-low p-space-md text-left flex flex-col justify-between min-h-[116px] shadow-sm hover:bg-surface-container transition-all active:scale-[0.98]" type="button">
+<div class="absolute inset-0 bg-gradient-to-br from-secondary/25 via-primary/10 to-transparent opacity-85 pointer-events-none"></div>
+<div class="relative flex items-start justify-between w-full">
+<div class="w-10 h-10 rounded-xl bg-secondary/20 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">high_res</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary/15 px-space-sm py-space-xs rounded-full">24-BIT</span>
+</div>
+<div class="relative flex flex-col mt-space-md">
+<span class="font-title-md text-title-md text-on-surface truncate">Hi-Res Only</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">86 FLAC • 6h 05m</span>
+</div>
+</button>
+<!-- Late Night Chill -->
+<button class="group relative overflow-hidden rounded-xl bg-surface-container-low p-space-md text-left flex flex-col justify-between min-h-[116px] shadow-sm hover:bg-surface-container transition-all active:scale-[0.98]" type="button">
+<div class="absolute inset-0 bg-gradient-to-br from-tertiary/20 via-transparent to-transparent opacity-80 pointer-events-none"></div>
+<div class="relative flex items-start justify-between w-full">
+<div class="w-10 h-10 rounded-xl bg-tertiary/20 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">bedtime</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-tertiary transition-colors text-[20px]">play_circle</span>
+</div>
+<div class="relative flex flex-col mt-space-md">
+<span class="font-title-md text-title-md text-on-surface truncate">Late Night Chill</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">64 tracks • 4h 32m</span>
+</div>
+</button>
+</div>
+</section>
+<!-- Your Playlists Section -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-title-lg text-title-lg text-on-surface">Your Playlists</h2>
+<button class="flex items-center gap-space-xs text-primary font-label-md text-label-md hover:opacity-80 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[18px]">sort</span>
+<span>Recently Edited</span>
+</button>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Playlist 1: Analog Warmth -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex items-center gap-space-md hover:bg-surface-container transition-colors shadow-sm">
+<!-- 2x2 Cover Collage -->
+<div class="w-16 h-16 rounded-lg overflow-hidden grid grid-cols-2 grid-rows-2 shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Minimalist vinyl record sleeve in deep obsidian and electric violet lighting, studio macro photography, warm analog aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOeBg0E2bjDDr7QUsFSkSirmdP5-ZsqvwJ8ROLgANw7Co8fuyJ8n13fPzMVuhtXJY5pS5hJGpyTxQTZaEiYS_cewRcxNZpvuoi8LrrEfgcCLkv17VYZXJUoofGvy1IpRSKiSc1d5uatge5REsqoBmocXdyeoYDw3bwIH5Uh1wY1lMakC64alZtES0cGGvczlRN_zPPhEEWnpa_u1FwnpyMz4ox6MyqzynbISAq7bY">
+<img class="w-full h-full object-cover" data-alt="Close up of glowing vacuum tube amplifier in dark listening room, warm amber and cyan reflections, audiophile hardware" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDspftetto9uFHe5BLu0CtkQkI9LzI10sb_0sq1xq6GkS8L3EHjbjr6WjGVHfDsQZBnNCbGJIkZfofNlOk6ULvJzb3ZLxogcaMGAO6Ho10t3j_kq4UYJ60LGhklmBqpj9zokMNYV45-N5W-C_tOsbEe0uR2XzlT1UIbG4aHEtnvFfozKaameenlOhVF4n_ui8vZRAG6Tj1tWZUUpf30Kq7kXQEnZ6R_7ZZoNCJIFPc">
+<img class="w-full h-full object-cover" data-alt="Abstract geometric soundwave sculpture in matte charcoal and neon violet, moody studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt8qcCP7zCT1bi_LZB-KTHEOAoG6w2Hnd7agXHktfWvAAe-Q05kgdD9On9fKnJZPFyclqqS-LvuGwIAO1WkUosVt9bQgdmE09CTojh2ClUQ6dJL2ARHEq8HNz3tFahp2ftZYHtjdjcmGZau2hUu3ky4ROfNQOCAHykiNwML1RPtRmEnvYsLbWSYR40tT0PEKCxMIt4zdHfqJiPYL2cutzAeDrxThy2wnc1-jyqLV0">
+<img class="w-full h-full object-cover" data-alt="Vintage reel-to-reel tape machine spinning in dark studio, subtle cyan LED indicators, high contrast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvHcdsr62Dcqa7nZfthCjCfa9e39HdsLMnakoaA4o6juZUQX1ZitF6LzGo-3zmJLzT_XEBXzAoEEaWp91KkkhiATtf7SD2ch7UL52B_cJN7XbFkYKjKNaKtXwibKyYUjyiGzCcaedeS-KxljAekZ6ufLQLviXo-ykakjrRInVYYo3obta3kwmNHpZcas9VaaEN6WxXoPemsZdp1a4CZ323r_iRwppbVczAwlQzibg">
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-on-surface truncate">Analog Warmth</span>
+<div class="flex items-center gap-space-xs mt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">48 songs</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary/15 px-space-sm rounded-full">FLAC</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Edit tags" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">label</span>
+</button>
+<button aria-label="Export playlist" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-secondary hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+</button>
+</div>
+</div>
+<!-- Playlist 2: Midnight Drive -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex items-center gap-space-md hover:bg-surface-container transition-colors shadow-sm">
+<div class="w-16 h-16 rounded-lg overflow-hidden grid grid-cols-2 grid-rows-2 shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Rainy Tokyo street at night with neon cyan and violet reflections on wet asphalt, cinematic synthwave mood" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpq9WHTGS11ru_nwqG2tKVs9cBZNG2sDj_btfeiAUWdwJ-XVtZjyLRMWXWcaIwBF9tjyS5OMHgU_1VSut7QghPJFlh4qmHZxxqY2pWvlqaebiBAMkvYT-X3fKuO-g76q38r3VuSGZXQXR7mhU-Q60PiFq1iPoBp7Bxl0RCV6XYPvcl9LyP96Utz7hZnCwkCV4UGgd34Rs2CaAgQ9V-kjhnqvH0rPPCyh-eCkopCFk">
+<img class="w-full h-full object-cover" data-alt="Retro sports car dashboard glowing in dark night drive, electric purple and cyan gauges, atmospheric" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMb_Ak4OLg1CJQQ5gTyN2nw0pN8NlVCi5V7ZuYxRwVpWxr50gxTaqnbNF1Z1WKPJ_FXtqqOGb05EqnQCjLWBe6MJhnhUjmaA-9zBRU8v1t0AQsBn_si7T0LbEVeg4Y2vUDAk73i0Op6Hw1ecrgCGfzZFNxxSoTDNpviOWYs62Uit0J974Bn_DyKYv-RC04EzqdO_Jh0QguL3WoDibecPGGuwpVUHRzKcDVWR7ewaA">
+<img class="w-full h-full object-cover" data-alt="Futuristic city skyline silhouette at dusk with deep indigo sky and glowing cyan towers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd-My5VLJteAIbZ7QQyHCtX42PSKATRQiB-_dSrVSo4quOGMz4qPXSEq6QAclvbPBYuLQc_ASXStqdlWjr0O_7YDa4aMNoY2uehJt_cRF0hJxDbrQ-jiNoxeux4bjOIC5-S1IHSNHDfn7HqVyq3MB3HDygiu7Mx95y_PepAN9cHHD7WfDttNPDigc0Oj_X8OpxjENa95He3qR6XrZTZYBbXCnjnxx8lAY1jkTIbzo">
+<img class="w-full h-full object-cover" data-alt="Abstract light trails on dark highway at midnight, violet and amber streaks, long exposure" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASylMyhIDlW0L0EdoomBBVK2_SzwiA94E7h1GDLF7cRmwculE7YBy83FJpTDtS9FEs72YBdsV36HrE7iSnt0dAwCMxUR_yg7zJs-n10xw12fEloXaZnKdZPL-iiOqNt55uN4veyParDzeogZU_OBblNnVS8jkWEck9vJEuqRrvurku1HOpyqaTVMv88gJ2Vgj4pezwo9fpTKiQd-SE3CCmgY8gx5c6I-nwOGLAPkA">
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-on-surface truncate">Midnight Drive</span>
+<div class="flex items-center gap-space-xs mt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">32 songs</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2h 14m</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Edit tags" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">label</span>
+</button>
+<button aria-label="Export playlist" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-secondary hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+</button>
+</div>
+</div>
+<!-- Playlist 3: Reference Acoustics -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex items-center gap-space-md hover:bg-surface-container transition-colors shadow-sm">
+<div class="w-16 h-16 rounded-lg overflow-hidden grid grid-cols-2 grid-rows-2 shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Grand piano hammers in dramatic spotlight against obsidian dark background, crisp acoustic photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPB9A67vbRZ_P7-p02Jq_D_csU5M3PyWB2_5f2sJRDAtmfwwO0NQaI4ehzxwoxr9T9lfm7gpubkR5xDzUwVHmSI1J8V_7STIBfABJnoYmKTBn_jWblEp2y5YhwYHjBxtYQkjCeACBWpRAmZOBCQ0MzwcgFovv7DqatTP7kAIvZF1o0Mv8H1_op8WieSvOcSycjyrQN9mNzxvRGS6SuFD9ZX7tTjDRwL2_S60-xtSo">
+<img class="w-full h-full object-cover" data-alt="Acoustic cello body with warm wood grain and subtle violet rim light, concert hall ambiance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxscAzNUUCnW4uoi0fQQeh3XoZNXevg8vcOVVTymyeVBOMInrcWTZhUSlp0e0BzEG_Pujd0vHzJGA-5xEJhMAsweCx9Eu7-RMzt689YTFLcqtksA1AjlT2QGFQOKhFyOqgpXuJRJppMOOOgabTTBPzPbR_x97rayNa7LNVIEUlSONTw_23xHvmvSHLtZuTHG44uYz98qBOIcpN6WpyrT-BF85qyzzXheihmim-ohY">
+<img class="w-full h-full object-cover" data-alt="Studio condenser microphone in dark vocal booth with soft cyan LED glow, precision audio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHPRcG9PxqlrwaG_n_J01wtdUIRS0_RySDfCfZsh58GPzt5o_--1SCtrKd3PGxG4g_81q6HXRpymMPTWHu3v_3fFGUWEq2__b8FyETSnlpXHS7kg5gFclWaB-PyDhMoakUKb6FktK1P5X5AQeFHVHG2ECv29c-Ex57lFwa-YKxCWUwB_7m3_VlP2xfSclZLmikjAHDGQNkWplafL00amg-qB-8B7MyhNrA4BU-vqU">
+<img class="w-full h-full object-cover" data-alt="Minimalist concert hall acoustic diffusers in dark wood and matte black, architectural symmetry" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaDmW13oTWqW5v6Q5UYx0CyVoEgVZS2i-zH2vHWWXyr0T7v3kBGSJfFJJeunhgOlkGLqAhbbFFKEfALBwEoSj-9K_yj8Wi0iyW1eQ8csXsm16hsO6tKopOq7ZBd5-cGSXN3cr6wkj0CvaQUImvPSc89vfvZx4kJcILcc3cy5A9iyVkw7QQNWbG5aoosINk0JZwVHQVIKnV-_HQmSUCjaLv3jTd_zN36nMgxAejeT8">
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-on-surface truncate">Reference Acoustics</span>
+<div class="flex items-center gap-space-xs mt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">21 songs</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary/15 px-space-sm rounded-full">DSD</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Edit tags" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">label</span>
+</button>
+<button aria-label="Export playlist" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-secondary hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Local Folders View (Hidden by default) -->
+<div class="hidden flex-col gap-space-md" id="view-folders">
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-secondary">sd_storage</span>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">/storage/emulated/0/Music</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1,248 lossless • 64.2 GB indexed</span>
+</div>
+</div>
+<button aria-label="Rescan folders" class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">sync</span>
+</button>
+</div>
+<div class="flex flex-col gap-space-sm">
+<button class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between hover:bg-surface-container transition-colors text-left" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-primary/15 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">folder</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">FLAC_24bit_Masters</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">18 folders • 214 tracks</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<button class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between hover:bg-surface-container transition-colors text-left" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">folder</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">DSD_SACD_Rips</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">6 folders • 52 tracks</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<button class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between hover:bg-surface-container transition-colors text-left" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-tertiary/15 text-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">folder</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Vinyl_Needle_Drops</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">12 folders • 98 tracks</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Floating Action Button (FAB) for Instant Smart Mix -->
+<button aria-label="Generate Instant Smart Mix" class="fixed bottom-24 right-5 z-40 h-14 px-space-lg rounded-2xl bg-primary text-on-primary shadow-xl flex items-center gap-space-sm hover:scale-105 active:scale-95 transition-all" id="fab-smart-mix" type="button">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">auto_awesome</span>
+<span class="font-label-lg text-label-lg">Smart Mix</span>
+</button>
+<!-- Subtle Toast Feedback -->
+<div class="fixed bottom-40 right-5 z-40 bg-surface-container-high text-on-surface px-space-md py-space-sm rounded-full shadow-lg flex items-center gap-space-xs opacity-0 pointer-events-none transition-opacity duration-300" id="mix-toast">
+<span class="material-symbols-outlined text-secondary text-[18px]">check_circle</span>
+<span class="font-label-md text-label-md">Instant Smart Mix queued!</span>
+</div>
+</div>
+<script>
+  (() => {
+    const tabPlaylists = document.getElementById('tab-playlists');
+    const tabFolders = document.getElementById('tab-folders');
+    const viewPlaylists = document.getElementById('view-playlists');
+    const viewFolders = document.getElementById('view-folders');
+    const fab = document.getElementById('fab-smart-mix');
+    const toast = document.getElementById('mix-toast');
+
+    function setActiveTab(isPlaylists) {
+      if (isPlaylists) {
+        tabPlaylists.className = 'flex-1 py-space-sm px-space-md rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-all shadow-md';
+        tabFolders.className = 'flex-1 py-space-sm px-space-md rounded-full text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-all';
+        tabPlaylists.setAttribute('aria-selected', 'true');
+        tabFolders.setAttribute('aria-selected', 'false');
+        viewPlaylists.classList.remove('hidden');
+        viewPlaylists.classList.add('flex');
+        viewFolders.classList.add('hidden');
+        viewFolders.classList.remove('flex');
+      } else {
+        tabFolders.className = 'flex-1 py-space-sm px-space-md rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-all shadow-md';
+        tabPlaylists.className = 'flex-1 py-space-sm px-space-md rounded-full text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-all';
+        tabFolders.setAttribute('aria-selected', 'true');
+        tabPlaylists.setAttribute('aria-selected', 'false');
+        viewFolders.classList.remove('hidden');
+        viewFolders.classList.add('flex');
+        viewPlaylists.classList.add('hidden');
+        viewPlaylists.classList.remove('flex');
+      }
+    }
+
+    tabPlaylists.addEventListener('click', () => setActiveTab(true));
+    tabFolders.addEventListener('click', () => setActiveTab(false));
+
+    let toastTimer;
+    fab.addEventListener('click', () => {
+      toast.classList.remove('opacity-0');
+      toast.classList.add('opacity-100');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+      }, 2200);
+    });
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-high/85 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.35)]" data-active-classes="text-primary bg-primary/15 rounded-full"><div class="flex justify-around items-center h-20 px-space-sm"><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[44px] px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-all" data-path="library" href="#"><span class="material-symbols-outlined">library_music</span><span class="font-label-sm text-label-sm">Library</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[44px] px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-all" data-path="now-playing" href="#"><span class="material-symbols-outlined">graphic_eq</span><span class="font-label-sm text-label-sm">Now Playing</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[44px] px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-all" data-path="equalizer" href="#"><span class="material-symbols-outlined">tune</span><span class="font-label-sm text-label-sm">Equalizer</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[44px] px-space-md py-space-xs transition-all text-primary bg-primary/15 rounded-full" data-path="playlists" href="#"><span class="material-symbols-outlined">queue_music</span><span class="font-label-sm text-label-sm">Playlists</span></a></div></nav>
+
+</body></html>

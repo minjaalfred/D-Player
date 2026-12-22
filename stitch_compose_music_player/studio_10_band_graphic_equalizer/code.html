@@ -1,0 +1,394 @@
+<!DOCTYPE html><html class="dark" lang="en"><svg class="inline-defs-container" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"></svg><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400..700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode: "class", theme: {extend: {colors: {"surface-variant": "#363435", "on-background": "#e6e1e2", "surface-bright": "#3a393a", "error-container": "#93000a", "outline-variant": "#48464b", secondary: "#cac5cb", "on-error": "#690005", "surface-tint": "#cac4d3", outline: "#938f96", tertiary: "#cdc6af", surface: "#141314", "on-tertiary-fixed": "#1e1c0d", "tertiary-fixed-dim": "#cdc6af", "on-primary": "#322f3a", "secondary-container": "#4a484d", "inverse-primary": "#605c69", "surface-container-high": "#2b2a2a", "on-secondary-container": "#bbb7bd", "secondary-fixed": "#e6e1e7", "surface-dim": "#141314", "primary-fixed": "#e7e0ef", "on-primary-fixed": "#1d1a24", "tertiary-container": "#2d2a1a", "on-error-container": "#ffdad6", "secondary-fixed-dim": "#cac5cb", background: "#141314", "inverse-on-surface": "#313031", "surface-container-lowest": "#0f0e0f", error: "#ffb4ab", "tertiary-fixed": "#e9e2ca", "on-secondary-fixed": "#1c1b1f", "on-surface-variant": "#cac5cc", "on-primary-container": "#948e9c", "on-tertiary": "#343120", "on-tertiary-container": "#96917c", "surface-container": "#201f20", "on-surface": "#e6e1e2", "on-secondary-fixed-variant": "#48464b", "primary-fixed-dim": "#cac4d3", primary: "#cac4d3", "on-secondary": "#312f34", "on-primary-fixed-variant": "#494551", "on-tertiary-fixed-variant": "#4b4735", "inverse-surface": "#e6e1e2", "primary-container": "#2b2833", "surface-container-highest": "#363435", "surface-container-low": "#1c1b1c"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {margin: "1.25rem", gutter: "1rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-xl": "2rem", "space-sm": "0.5rem", "space-md": "1rem"}, fontFamily: {"label-sm": ["Roboto Flex"], "headline-lg": ["Roboto Flex"], "body-md": ["Roboto Flex"], "label-md": ["Roboto Flex"], "label-lg": ["Roboto Flex"], "headline-sm": ["Roboto Flex"], "display-lg-mobile": ["Roboto Flex"], "display-lg": ["Roboto Flex"], "title-md": ["Roboto Flex"], "headline-md": ["Roboto Flex"], "body-lg": ["Roboto Flex"], "title-lg": ["Roboto Flex"], headline: ["Roboto Flex"], display: ["Roboto Flex"], body: ["Roboto Flex"], label: ["Roboto Flex"]}, fontSize: {"label-sm": ["11px", {lineHeight: "14px", letterSpacing: "0.03em", fontWeight: "500"}], "headline-lg": ["28px", {lineHeight: "36px", letterSpacing: "-0.015em", fontWeight: "600"}], "body-md": ["14px", {lineHeight: "20px", fontWeight: "400"}], "label-md": ["12px", {lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500"}], "label-lg": ["14px", {lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "500"}], "headline-sm": ["20px", {lineHeight: "28px", fontWeight: "600"}], "display-lg-mobile": ["28px", {lineHeight: "34px", letterSpacing: "-0.02em", fontWeight: "700"}], "display-lg": ["36px", {lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "700"}], "title-md": ["16px", {lineHeight: "22px", letterSpacing: "0.005em", fontWeight: "500"}], "headline-md": ["24px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}], "body-lg": ["16px", {lineHeight: "24px", fontWeight: "400"}], "title-lg": ["18px", {lineHeight: "24px", fontWeight: "500"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="D-Player Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDoVWmyI5zdrY1mcIX_usCIAknBCGZLP9VH1IWij4GzdpA6wfl1sC8iQagXdLSCHSC2kAvTdEuKGBcN1ns7gSLEgVSi_MZrcsMrDCHoJ7sRMKcZHxNsg6G8mc9QSAW2s4auxeihVbbDx2q_8xSsajOSOgB-FGi4tv4QWURvXcfuEnNIDPRrhHT2Lv5zcqHJYi57Qdl0P6pNr8xBeMTl39Mc6LuHJovHJOcj2F_NnI4"><div class="flex flex-col min-w-0"><span class="font-title-md text-title-md text-on-surface truncate">D-Player</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Equalizer</span></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Search" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined">search</span></button><button aria-label="DLNA Cast" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-secondary hover:bg-surface-container-high transition-colors" type="button"></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full gap-space-md pb-space-lg">
+<!-- Master EQ & Preset Header Bar -->
+<div class="flex items-center justify-between gap-space-sm bg-surface-container-low rounded-xl px-space-md py-space-sm shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<button aria-checked="true" aria-label="Master EQ" class="relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full bg-primary transition-colors duration-200 shadow-md shadow-primary/25" id="master-eq-toggle" role="switch" type="button">
+<span class="pointer-events-none inline-block h-5 w-5 translate-x-6 rounded-full bg-on-primary shadow-sm transition-transform duration-200" id="master-eq-thumb"></span>
+</button>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Master EQ</span>
+<span class="font-label-sm text-label-sm text-primary truncate" id="master-eq-status">Active • 24-bit/96kHz</span>
+</div>
+</div>
+<!-- Preset Selector Dropdown Pill -->
+<div class="relative shrink-0">
+<button class="flex items-center gap-space-xs bg-surface-container-high hover:bg-surface-container-highest text-on-surface rounded-full px-space-md py-space-xs min-h-[38px] transition-colors shadow-sm" id="preset-btn" type="button">
+<span class="material-symbols-outlined text-primary text-[18px]">graphic_eq</span>
+<span class="font-label-lg text-label-lg text-on-surface" id="preset-label">Audiophile</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">expand_more</span>
+</button>
+<div class="hidden absolute right-0 mt-space-xs w-44 rounded-xl bg-surface-container-high shadow-xl py-space-xs z-30" id="preset-menu">
+<button class="w-full text-left px-space-md py-space-sm font-label-lg text-label-lg text-primary bg-primary/15 flex items-center justify-between" data-preset="Audiophile" type="button">
+<span>Audiophile</span>
+<span class="material-symbols-outlined text-[16px]">check</span>
+</button>
+<button class="w-full text-left px-space-md py-space-sm font-label-lg text-label-lg text-on-surface hover:bg-surface-container-highest flex items-center justify-between" data-preset="Flat" type="button">
+<span>Flat</span>
+</button>
+<button class="w-full text-left px-space-md py-space-sm font-label-lg text-label-lg text-on-surface hover:bg-surface-container-highest flex items-center justify-between" data-preset="Bass Boost" type="button">
+<span>Bass Boost</span>
+</button>
+<button class="w-full text-left px-space-md py-space-sm font-label-lg text-label-lg text-on-surface hover:bg-surface-container-highest flex items-center justify-between" data-preset="Vocal Clarity" type="button">
+<span>Vocal Clarity</span>
+</button>
+<button class="w-full text-left px-space-md py-space-sm font-label-lg text-label-lg text-on-surface hover:bg-surface-container-highest flex items-center justify-between" data-preset="Studio Reference" type="button">
+<span>Studio Reference</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Interactive Frequency Curve Visualizer & 10-Band EQ -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md gap-space-md shadow-md transition-opacity duration-200" id="eq-panel">
+<!-- Top Info Row -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-secondary/15 text-secondary font-label-sm text-label-sm">10-BAND</span>
+<span class="font-label-md text-label-md text-on-surface-variant">31Hz – 16kHz</span>
+</div>
+<span class="font-label-md text-label-md text-primary tabular-nums" id="eq-active-band-readout">1kHz: +1.5 dB</span>
+</div>
+<!-- Frequency Curve Visualizer SVG -->
+<div class="relative w-full h-28 bg-surface-container-lowest rounded-xl overflow-hidden">
+<svg class="w-full h-full" id="eq-curve-svg" preserveAspectRatio="none" viewBox="0 0 340 112">
+<defs>
+<linearGradient id="eqStrokeGrad" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#d0bcff"></stop>
+<stop offset="50%" stop-color="#a078ff"></stop>
+<stop offset="100%" stop-color="#4cd7f6"></stop>
+</linearGradient>
+<linearGradient id="eqFillGrad" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#d0bcff" stop-opacity="0.32"></stop>
+<stop offset="60%" stop-color="#4cd7f6" stop-opacity="0.10"></stop>
+<stop offset="100%" stop-color="#0d0e12" stop-opacity="0"></stop>
+</linearGradient>
+<filter height="140%" id="eqGlow" width="120%" x="-10%" y="-20%">
+<feGaussianBlur result="blur" stdDeviation="3"></feGaussianBlur>
+<feMerge>
+<feMergeNode in="blur"></feMergeNode>
+<feMergeNode in="SourceGraphic"></feMergeNode>
+</feMerge>
+</filter>
+</defs>
+<!-- Subtle Grid Lines -->
+<line stroke="#343439" stroke-dasharray="3 3" stroke-width="0.75" x1="0" x2="340" y1="28" y2="28"></line>
+<line stroke="#494454" stroke-width="1" x1="0" x2="340" y1="56" y2="56"></line>
+<line stroke="#343439" stroke-dasharray="3 3" stroke-width="0.75" x1="0" x2="340" y1="84" y2="84"></line>
+<!-- Filled Area & Glowing Bezier Curve -->
+<path d="M 14 43.166666666666664 C 31.333333333333332 43.166666666666664, 31.333333333333332 46.833333333333336, 48.666666666666664 46.833333333333336 C 66 46.833333333333336, 66 52.33333333333334, 83.33333333333333 52.33333333333334 C 100.66666666666666 52.33333333333334, 100.66666666666666 57.83333333333333, 118 57.83333333333333 C 135.33333333333331 57.83333333333333, 135.33333333333331 56, 152.66666666666666 56 C 170 56, 170 50.5, 187.33333333333331 50.5 C 204.66666666666666 50.5, 204.66666666666666 46.833333333333336, 222 46.833333333333336 C 239.33333333333331 46.833333333333336, 239.33333333333331 43.166666666666664, 256.66666666666663 43.166666666666664 C 274 43.166666666666664, 274 39.5, 291.3333333333333 39.5 C 308.66666666666663 39.5, 308.66666666666663 45, 326 45 L 326 112 L 14 112 Z" fill="url(#eqFillGrad)" id="eq-fill-path"></path>
+<path d="M 14 43.166666666666664 C 31.333333333333332 43.166666666666664, 31.333333333333332 46.833333333333336, 48.666666666666664 46.833333333333336 C 66 46.833333333333336, 66 52.33333333333334, 83.33333333333333 52.33333333333334 C 100.66666666666666 52.33333333333334, 100.66666666666666 57.83333333333333, 118 57.83333333333333 C 135.33333333333331 57.83333333333333, 135.33333333333331 56, 152.66666666666666 56 C 170 56, 170 50.5, 187.33333333333331 50.5 C 204.66666666666666 50.5, 204.66666666666666 46.833333333333336, 222 46.833333333333336 C 239.33333333333331 46.833333333333336, 239.33333333333331 43.166666666666664, 256.66666666666663 43.166666666666664 C 274 43.166666666666664, 274 39.5, 291.3333333333333 39.5 C 308.66666666666663 39.5, 308.66666666666663 45, 326 45" fill="none" filter="url(#eqGlow)" id="eq-stroke-path" stroke="url(#eqStrokeGrad)" stroke-linecap="round" stroke-width="2.75"></path>
+<!-- Control Dots -->
+<g id="eq-curve-dots"><circle cx="14" cy="43.166666666666664" r="3" fill="#d0bcff"></circle><circle cx="48.666666666666664" cy="46.833333333333336" r="3" fill="#d0bcff"></circle><circle cx="83.33333333333333" cy="52.33333333333334" r="3" fill="#d0bcff"></circle><circle cx="118" cy="57.83333333333333" r="3" fill="#d0bcff"></circle><circle cx="152.66666666666666" cy="56" r="3" fill="#d0bcff"></circle><circle cx="187.33333333333331" cy="50.5" r="3" fill="#d0bcff"></circle><circle cx="222" cy="46.833333333333336" r="3" fill="#4cd7f6"></circle><circle cx="256.66666666666663" cy="43.166666666666664" r="3" fill="#4cd7f6"></circle><circle cx="291.3333333333333" cy="39.5" r="3" fill="#4cd7f6"></circle><circle cx="326" cy="45" r="3" fill="#4cd7f6"></circle></g>
+</svg>
+<div class="absolute top-1.5 left-2 font-label-sm text-label-sm text-on-surface-variant/70 pointer-events-none">+12dB</div>
+<div class="absolute bottom-1.5 left-2 font-label-sm text-label-sm text-on-surface-variant/70 pointer-events-none">-12dB</div>
+</div>
+<!-- 10 Vertical Slider Bands -->
+<div class="flex items-stretch gap-space-xs">
+<!-- dB Scale Column -->
+<div class="flex flex-col justify-between py-2 pr-1 text-right shrink-0 select-none">
+<span class="font-label-sm text-label-sm text-on-surface-variant">+12</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">0</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">-12</span>
+</div>
+<!-- 10 Band Sliders -->
+<div class="grid grid-cols-10 flex-1 gap-1" id="eq-sliders-container"><div class="flex flex-col items-center gap-1 select-none"><div class="relative w-full h-36 flex items-center justify-center touch-none cursor-pointer" data-index="0"><div class="w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative"><div class="absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75" style="height: 64.5833%;"></div></div><div class="absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none" style="bottom: calc(64.5833% - 8px);"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">31</span></div><div class="flex flex-col items-center gap-1 select-none"><div class="relative w-full h-36 flex items-center justify-center touch-none cursor-pointer" data-index="1"><div class="w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative"><div class="absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75" style="height: 60.4167%;"></div></div><div class="absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none" style="bottom: calc(60.4167% - 8px);"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">62</span></div><div class="flex flex-col items-center gap-1 select-none"><div class="relative w-full h-36 flex items-center justify-center touch-none cursor-pointer" data-index="2"><div class="w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative"><div class="absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75" style="height: 54.1667%;"></div></div><div class="absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none" style="bottom: calc(54.1667% - 8px);"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">125</span></div><div class="flex flex-col items-center gap-1 select-none"><div class="relative w-full h-36 flex items-center justify-center touch-none cursor-pointer" data-index="3"><div class="w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative"><div class="absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75" style="height: 47.9167%;"></div></div><div class="absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none" style="bottom: calc(47.9167% - 8px);"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">250</span></div><div class="flex flex-col items-center gap-1 select-none"><div class="relative w-full h-36 flex items-center justify-center touch-none cursor-pointer" data-index="4"><div class="w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative"><div class="absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75" style="height: 50%;"></div></div><div class="absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none" style="bottom: calc(50% - 8px);"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">500</span></div><div class="flex flex-col items-center gap-1 select-none"><div class="relative w-full h-36 flex items-center justify-center touch-none cursor-pointer" data-index="5"><div class="w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative"><div class="absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75" style="height: 56.25%;"></div></div><div class="absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none" style="bottom: calc(56.25% - 8px);"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">1k</span></div><div class="flex flex-col items-center gap-1 select-none"><div class="relative w-full h-36 flex items-center justify-center touch-none cursor-pointer" data-index="6"><div class="w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative"><div class="absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75" style="height: 60.4167%;"></div></div><div class="absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none" style="bottom: calc(60.4167% - 8px);"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">2k</span></div><div class="flex flex-col items-center gap-1 select-none"><div class="relative w-full h-36 flex items-center justify-center touch-none cursor-pointer" data-index="7"><div class="w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative"><div class="absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75" style="height: 64.5833%;"></div></div><div class="absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none" style="bottom: calc(64.5833% - 8px);"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">4k</span></div><div class="flex flex-col items-center gap-1 select-none"><div class="relative w-full h-36 flex items-center justify-center touch-none cursor-pointer" data-index="8"><div class="w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative"><div class="absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75" style="height: 68.75%;"></div></div><div class="absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none" style="bottom: calc(68.75% - 8px);"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">8k</span></div><div class="flex flex-col items-center gap-1 select-none"><div class="relative w-full h-36 flex items-center justify-center touch-none cursor-pointer" data-index="9"><div class="w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative"><div class="absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75" style="height: 62.5%;"></div></div><div class="absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none" style="bottom: calc(62.5% - 8px);"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant">16k</span></div></div>
+</div>
+</div>
+<!-- Sound Enhancements Section -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<span class="font-title-md text-title-md text-on-surface">Sound Enhancements</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">DSP Engine</span>
+</div>
+<!-- 2-Column Bento for Bass Boost & Virtualizer -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Bass Boost Circular Dial Card -->
+<div class="flex flex-col justify-between bg-surface-container-low rounded-xl p-space-md gap-space-sm shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">Bass Boost</span>
+<span class="font-label-md text-label-md text-primary tabular-nums" id="bass-val-label">65%</span>
+</div>
+<div class="relative flex items-center justify-center my-1">
+<svg class="w-24 h-24 -rotate-90" viewBox="0 0 100 100">
+<circle cx="50" cy="50" fill="none" r="40" stroke="#292a2e" stroke-width="8"></circle>
+<circle class="transition-all duration-150" cx="50" cy="50" fill="none" id="bass-dial-arc" r="40" stroke="#d0bcff" stroke-dasharray="251.2" stroke-dashoffset="87.9" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-primary text-[22px]">speaker</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sub-Bass</span>
+</div>
+</div>
+<input aria-label="Bass Boost" class="w-full accent-primary cursor-pointer h-1.5 bg-surface-container-high rounded-full" id="bass-slider" max="100" min="0" type="range" value="65">
+</div>
+<!-- Virtualizer Toggle & Slider Card -->
+<div class="flex flex-col justify-between bg-surface-container-low rounded-xl p-space-md gap-space-sm shadow-sm">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Virtualizer</span>
+<button aria-checked="true" aria-label="Virtualizer" class="relative inline-flex h-6 w-10 shrink-0 cursor-pointer items-center rounded-full bg-secondary transition-colors duration-200" id="virtualizer-toggle" role="switch" type="button">
+<span class="pointer-events-none inline-block h-4 w-4 translate-x-5 rounded-full bg-on-secondary transition-transform duration-200" id="virtualizer-thumb"></span>
+</button>
+</div>
+<div class="flex flex-col items-center justify-center my-1 gap-1">
+<div class="w-14 h-14 rounded-full bg-secondary/15 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-[28px]">surround_sound</span>
+</div>
+<span class="font-label-md text-label-md text-secondary tabular-nums" id="virtualizer-val-label">40% Wide</span>
+</div>
+<input aria-label="Virtualizer Strength" class="w-full accent-secondary cursor-pointer h-1.5 bg-surface-container-high rounded-full" id="virtualizer-slider" max="100" min="0" type="range" value="40">
+</div>
+</div>
+<!-- Reverb Preset Chip Selector Card -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md gap-space-sm shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">spatial_audio_off</span>
+<span class="font-label-lg text-label-lg text-on-surface">Reverb Environment</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary" id="reverb-active-label">Studio</span>
+</div>
+<div class="flex flex-wrap gap-space-sm" id="reverb-chips">
+<button class="px-space-md py-space-xs rounded-full font-label-md text-label-md bg-primary/20 text-primary transition-colors" data-reverb="Studio" type="button">Studio</button>
+<button class="px-space-md py-space-xs rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" data-reverb="Hall" type="button">Hall</button>
+<button class="px-space-md py-space-xs rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" data-reverb="Chamber" type="button">Chamber</button>
+<button class="px-space-md py-space-xs rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" data-reverb="Off" type="button">Off</button>
+</div>
+</div>
+<!-- Limiter Toggle Card -->
+<div class="flex items-center justify-between bg-surface-container-low rounded-xl px-space-md py-space-sm shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary text-[20px]">compress</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Hard Limiter</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Prevents digital clipping at +0.0 dBFS</span>
+</div>
+</div>
+<button aria-checked="true" aria-label="Hard Limiter" class="relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full bg-primary transition-colors duration-200" id="limiter-toggle" role="switch" type="button">
+<span class="pointer-events-none inline-block h-5 w-5 translate-x-6 rounded-full bg-on-primary shadow-sm transition-transform duration-200" id="limiter-thumb"></span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  (() => {
+    const freqs = ['31', '62', '125', '250', '500', '1k', '2k', '4k', '8k', '16k'];
+    const presets = {
+      'Audiophile': [3.5, 2.5, 1.0, -0.5, 0.0, 1.5, 2.5, 3.5, 4.5, 3.0],
+      'Flat': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      'Bass Boost': [6.5, 5.5, 4.0, 2.0, 0.5, 0.0, 0.5, 1.0, 1.5, 1.0],
+      'Vocal Clarity': [-2.0, -1.5, 0.0, 1.5, 3.5, 4.5, 4.0, 2.5, 1.0, 0.0],
+      'Studio Reference': [1.0, 0.5, 0.0, 0.0, 0.5, 0.5, 1.0, 1.5, 1.5, 1.0]
+    };
+
+    let bands = [...presets['Audiophile']];
+    let masterEnabled = true;
+
+    const slidersContainer = document.getElementById('eq-sliders-container');
+    const strokePath = document.getElementById('eq-stroke-path');
+    const fillPath = document.getElementById('eq-fill-path');
+    const dotsGroup = document.getElementById('eq-curve-dots');
+    const readout = document.getElementById('eq-active-band-readout');
+
+    function renderSliders() {
+      slidersContainer.innerHTML = '';
+      bands.forEach((val, idx) => {
+        const col = document.createElement('div');
+        col.className = 'flex flex-col items-center gap-1 select-none';
+
+        const track = document.createElement('div');
+        track.className = 'relative w-full h-36 flex items-center justify-center touch-none cursor-pointer';
+        track.dataset.index = idx;
+
+        const rail = document.createElement('div');
+        rail.className = 'w-1.5 h-full rounded-full bg-surface-container-highest overflow-hidden relative';
+
+        const pct = ((val + 12) / 24) * 100;
+        const fill = document.createElement('div');
+        fill.className = 'absolute bottom-0 inset-x-0 rounded-full bg-gradient-to-t from-primary to-secondary transition-all duration-75';
+        fill.style.height = `${pct}%`;
+
+        const thumb = document.createElement('div');
+        thumb.className = 'absolute w-4 h-4 rounded-full bg-primary shadow-md shadow-primary/40 transition-all duration-75 pointer-events-none';
+        thumb.style.bottom = `calc(${pct}% - 8px)`;
+
+        rail.appendChild(fill);
+        track.appendChild(rail);
+        track.appendChild(thumb);
+
+        const label = document.createElement('span');
+        label.className = 'font-label-sm text-label-sm text-on-surface-variant';
+        label.textContent = freqs[idx];
+
+        col.appendChild(track);
+        col.appendChild(label);
+        slidersContainer.appendChild(col);
+
+        const updateFromPointer = (clientY) => {
+          const rect = track.getBoundingClientRect();
+          const rel = Math.max(0, Math.min(1, 1 - (clientY - rect.top) / rect.height));
+          const db = Math.round((rel * 24 - 12) * 2) / 2;
+          bands[idx] = db;
+          const newPct = ((db + 12) / 24) * 100;
+          fill.style.height = `${newPct}%`;
+          thumb.style.bottom = `calc(${newPct}% - 8px)`;
+          const sign = db > 0 ? '+' : '';
+          readout.textContent = `${freqs[idx]}Hz: ${sign}${db.toFixed(1)} dB`;
+          updateCurve();
+        };
+
+        track.addEventListener('pointerdown', (e) => {
+          track.setPointerCapture(e.pointerId);
+          updateFromPointer(e.clientY);
+        });
+        track.addEventListener('pointermove', (e) => {
+          if (e.buttons > 0 || e.pointerType === 'touch') {
+            if (track.hasPointerCapture(e.pointerId)) {
+              updateFromPointer(e.clientY);
+            }
+          }
+        });
+      });
+    }
+
+    function updateCurve() {
+      const w = 340;
+      const h = 112;
+      const padX = 14;
+      const stepX = (w - padX * 2) / (bands.length - 1);
+      const points = bands.map((db, i) => ({
+        x: padX + i * stepX,
+        y: h - ((db + 12) / 24) * (h - 24) - 12
+      }));
+
+      let d = `M ${points[0].x} ${points[0].y}`;
+      for (let i = 0; i < points.length - 1; i++) {
+        const p0 = points[i];
+        const p1 = points[i + 1];
+        const cx = (p0.x + p1.x) / 2;
+        d += ` C ${cx} ${p0.y}, ${cx} ${p1.y}, ${p1.x} ${p1.y}`;
+      }
+
+      strokePath.setAttribute('d', d);
+      fillPath.setAttribute('d', `${d} L ${points[points.length - 1].x} ${h} L ${points[0].x} ${h} Z`);
+
+      dotsGroup.innerHTML = points.map((p, i) =>
+        `<circle cx="${p.x}" cy="${p.y}" r="3" fill="${i > 5 ? '#4cd7f6' : '#d0bcff'}" />`
+      ).join('');
+    }
+
+    renderSliders();
+    updateCurve();
+
+    // Master EQ Toggle
+    const masterToggle = document.getElementById('master-eq-toggle');
+    const masterThumb = document.getElementById('master-eq-thumb');
+    const masterStatus = document.getElementById('master-eq-status');
+    const eqPanel = document.getElementById('eq-panel');
+
+    masterToggle.addEventListener('click', () => {
+      masterEnabled = !masterEnabled;
+      masterToggle.setAttribute('aria-checked', masterEnabled);
+      masterToggle.classList.toggle('bg-primary', masterEnabled);
+      masterToggle.classList.toggle('bg-surface-container-highest', !masterEnabled);
+      masterThumb.classList.toggle('translate-x-6', masterEnabled);
+      masterThumb.classList.toggle('translate-x-1', !masterEnabled);
+      masterStatus.textContent = masterEnabled ? 'Active • 24-bit/96kHz' : 'Bypassed';
+      masterStatus.classList.toggle('text-primary', masterEnabled);
+      masterStatus.classList.toggle('text-on-surface-variant', !masterEnabled);
+      eqPanel.classList.toggle('opacity-45', !masterEnabled);
+    });
+
+    // Preset Dropdown
+    const presetBtn = document.getElementById('preset-btn');
+    const presetMenu = document.getElementById('preset-menu');
+    const presetLabel = document.getElementById('preset-label');
+
+    presetBtn.addEventListener('click', () => {
+      presetMenu.classList.toggle('hidden');
+    });
+
+    presetMenu.querySelectorAll('button[data-preset]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const name = btn.dataset.preset;
+        presetLabel.textContent = name;
+        bands = [...presets[name]];
+        renderSliders();
+        updateCurve();
+        presetMenu.classList.add('hidden');
+      });
+    });
+
+    // Bass Boost Dial
+    const bassSlider = document.getElementById('bass-slider');
+    const bassArc = document.getElementById('bass-dial-arc');
+    const bassLabel = document.getElementById('bass-val-label');
+    bassSlider.addEventListener('input', (e) => {
+      const val = Number(e.target.value);
+      bassLabel.textContent = `${val}%`;
+      const offset = 251.2 - (val / 100) * 251.2;
+      bassArc.style.strokeDashoffset = offset;
+    });
+
+    // Virtualizer Toggle & Slider
+    const virtToggle = document.getElementById('virtualizer-toggle');
+    const virtThumb = document.getElementById('virtualizer-thumb');
+    const virtSlider = document.getElementById('virtualizer-slider');
+    const virtLabel = document.getElementById('virtualizer-val-label');
+    let virtEnabled = true;
+
+    virtToggle.addEventListener('click', () => {
+      virtEnabled = !virtEnabled;
+      virtToggle.setAttribute('aria-checked', virtEnabled);
+      virtToggle.classList.toggle('bg-secondary', virtEnabled);
+      virtToggle.classList.toggle('bg-surface-container-highest', !virtEnabled);
+      virtThumb.classList.toggle('translate-x-5', virtEnabled);
+      virtThumb.classList.toggle('translate-x-1', !virtEnabled);
+      virtSlider.disabled = !virtEnabled;
+    });
+
+    virtSlider.addEventListener('input', (e) => {
+      virtLabel.textContent = `${e.target.value}% Wide`;
+    });
+
+    // Reverb Chips
+    const reverbChips = document.getElementById('reverb-chips');
+    const reverbLabel = document.getElementById('reverb-active-label');
+    reverbChips.querySelectorAll('button[data-reverb]').forEach(chip => {
+      chip.addEventListener('click', () => {
+        reverbChips.querySelectorAll('button').forEach(c => {
+          c.className = 'px-space-md py-space-xs rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors';
+        });
+        chip.className = 'px-space-md py-space-xs rounded-full font-label-md text-label-md bg-primary/20 text-primary transition-colors';
+        reverbLabel.textContent = chip.dataset.reverb;
+      });
+    });
+
+    // Limiter Toggle
+    const limiterToggle = document.getElementById('limiter-toggle');
+    const limiterThumb = document.getElementById('limiter-thumb');
+    let limiterEnabled = true;
+    limiterToggle.addEventListener('click', () => {
+      limiterEnabled = !limiterEnabled;
+      limiterToggle.setAttribute('aria-checked', limiterEnabled);
+      limiterToggle.classList.toggle('bg-primary', limiterEnabled);
+      limiterToggle.classList.toggle('bg-surface-container-highest', !limiterEnabled);
+      limiterThumb.classList.toggle('translate-x-6', limiterEnabled);
+      limiterThumb.classList.toggle('translate-x-1', !limiterEnabled);
+    });
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-high/85 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.35)]" data-active-classes="text-primary bg-primary/15 rounded-full"><div class="flex justify-around items-center h-20 px-space-sm"><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[44px] px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-all" data-path="library" href="#"><span class="material-symbols-outlined">library_music</span><span class="font-label-sm text-label-sm">Library</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[44px] px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-all" data-path="now-playing" href="#"><span class="material-symbols-outlined">graphic_eq</span><span class="font-label-sm text-label-sm">Now Playing</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[44px] px-space-md py-space-xs transition-all text-primary bg-primary/15 rounded-full" data-path="equalizer" href="#"><span class="material-symbols-outlined">tune</span><span class="font-label-sm text-label-sm">Equalizer</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[44px] px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-all" data-path="playlists" href="#"><span class="material-symbols-outlined">queue_music</span><span class="font-label-sm text-label-sm">Playlists</span></a></div></nav>
+
+
+</body></html>

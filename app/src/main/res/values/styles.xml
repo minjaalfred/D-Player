@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.DPlayer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dplayer_primary</item>
+        <item name="colorSecondary">@color/dplayer_secondary</item>
+        <item name="colorSurface">@color/dplayer_surface</item>
+        <item name="colorOnBackground">@color/dplayer_on_background</item>
+        <item name="colorOnSurface">@color/dplayer_on_surface</item>
+        <item name="colorError">@color/dplayer_error</item>
+        <item name="android:colorBackground">@color/dplayer_background</item>
+        <item name="android:windowBackground">@color/dplayer_background</item>
+        <item name="android:statusBarColor">@color/dplayer_primary</item>
+        <item name="android:navigationBarColor">@color/dplayer_background</item>
+    </style>
+
+    <!-- Player activity theme -->
+    <style name="Theme.DPlayer.Player" parent="Theme.DPlayer">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowTranslucentStatus">true</item>
+    </style>
+
+    <!-- Widget theme -->
+    <style name="Theme.DPlayer.Widget" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dplayer_primary</item>
+        <item name="colorSurface">@color/dplayer_surface</item>
+    </style>
+
+    <!-- Dialog theme -->
+    <style name="Theme.DPlayer.Dialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="colorPrimary">@color/dplayer_primary</item>
+        <item name="colorSurface">@color/dplayer_surface</item>
+        <item name="colorOnSurface">@color/dplayer_on_surface</item>
+    </style>
+</resources>
